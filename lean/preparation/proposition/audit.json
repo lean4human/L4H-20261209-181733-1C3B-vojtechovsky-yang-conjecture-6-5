@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The quantifier includes p = 2. Table 1 lists two medial and two 2-reductive classes there, giving the required zero difference.",
+      "clause": "rack-count",
+      "conclusion": "The first conjunct subtracts the 2-reductive rack class count from the medial rack class count and sets that difference to p minus 2.",
+      "definitions": "Bijective rows and left self-distributivity define rack tables on Fin p. Their quotient identifies exactly operation-preserving bijections before filtering by the medial or 2-reductive law.",
+      "dependencies": "The operation tables and their quotients are finite. The paper on p. 2 includes every 2-reductive rack among medial racks, so natural subtraction is the ordinary difference.",
+      "hypotheses": "Primality is the only assumption on p. At positive prime order the carriers are nonempty and every p-element carrier can be relabelled by Fin p.",
+      "nonvacuity": "The domain contains p = 2 and p = 3. Table 1 gives medial and 2-reductive rack counts of 6 and 5 at p = 3, so the difference can be positive.",
+      "quantifiers": "The opening prose quantifies over every prime p. The outer Lean binder ranges over all natural numbers and imposes p.Prime.",
+      "scope_and_credit": "This is the first equality of Conjecture 6.5 by Vojtěchovský and Yang. The fixed TrureTuring result supplies its formal proof.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Table 2 lists one medial and one 2-reductive quandle class at p = 2, which is included and gives difference zero.",
+      "clause": "quandle-count",
+      "conclusion": "The second conjunct subtracts the 2-reductive quandle class count from the medial quandle class count and equates it to p minus 2.",
+      "definitions": "The two quandle counts use the same operation-preserving rack quotient, intersecting the medial and 2-reductive predicates respectively with idempotence.",
+      "dependencies": "The finite class quotient carries well-defined law predicates by transport along operation isomorphisms. The 2-reductive quandle classes lie inside the medial quandle classes.",
+      "hypotheses": "The p.Prime premise covers both count equations. The relevant class restrictions are the named law and quandle idempotence, with no connectedness assumption.",
+      "nonvacuity": "The trivial operation x*y = y gives a class in both filters at every prime order. At p = 3, Table 2 gives counts of 3 and 2.",
+      "quantifiers": "The same universal prime p binder governs the second equality. The idempotent law in each quandle class holds for every element.",
+      "scope_and_credit": "This is the second equality in the original Conjecture 6.5. The earlier finite enumeration motivates the conjecture, and the fixed TrureTuring theorem proves the full equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At p = 2, Table 1 gives equal class counts for the nested filters, so the extra premises admit no such rack. The target keeps this prime in scope.",
+      "clause": "rack-idempotence",
+      "conclusion": "The implication concludes x ◃ x = x for every x. This is exactly the extra law that makes such a rack a quandle.",
+      "definitions": "Rack.IsAbelian is the four-variable medial identity of §1.1, as its use in the fixed upstream code shows. The target spells out 2-reductivity as equation (1.1).",
+      "dependencies": "The Mathlib Rack interface supplies invertible left translations and left self-distributivity. The Nat.card premise and the explicit identities realize the original size and law requirements.",
+      "hypotheses": "Nat.card R = p sets the carrier size and forces finiteness and nonemptiness at prime p. The assumptions are the rack laws, mediality and failure of 2-reductivity.",
+      "nonvacuity": "At p = 3, Table 1 has six medial and five 2-reductive rack classes. The inclusion of the latter in the former gives a class satisfying the rack premises there.",
+      "quantifiers": "After fixing an arbitrary prime p, Lean ranges over an arbitrary carrier R with a Rack instance and then over every element x of R.",
+      "scope_and_credit": "The sentence immediately after Conjecture 6.5 supplies this implication. The same fixed TrureTuring declaration includes it for arbitrary prime-cardinality rack carriers.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "85a6049ec86decf2f1a2ef096f7b420b8b24ab16d0d26db0bb16b2c681372b98",
+  "repository": "lean4human/L4H-20261209-181733-1C3B-vojtechovsky-yang-conjecture-6-5",
+  "reviewer_operation": "site-review-UUCLUtG49JtscmJlCM5e__HxsouNzkDBhpLsnylAI5Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The three anchors cover all of Conjecture 6.5 and its immediately following sentence on the printed page 15. The common prime quantifier, rack and quandle laws, two separate isomorphism-class differences and the entire final implication match the original definitions and count notation on pp. 1–4. No source clause for this target is omitted.",
+  "source_digest": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579",
+  "target_id": "proposition"
+}
