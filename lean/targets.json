@@ -24,6 +24,30 @@
           "value": "这两个差值分别计数不满足 2-约化律的中位同构类。猜想给出每个素数阶的精确计数，并断言其中每个中位 rack 都满足幂等律。"
         }
       },
+      "review": {
+        "boundary_cases": "The least prime is 2 and both differences are zero there, as shown by Tables 1–2. Zero and one are outside the prime domain.",
+        "correspondence": {
+          "conclusion": "Both differences equal p minus 2, and every prime-order medial rack failing 2-reductivity is idempotent at all elements.",
+          "correspondence": "The first two conjuncts use the four law-filtered Nat.card counts on the Fin p operation-table quotient. The third conjunct directly encodes the implication on an arbitrary p-element rack.",
+          "definitions": "The frozen assumptions match the Introduction and §1.1 for racks, quandles, mediality and 2-reductivity. Tables 1–2 and §1.4 define all four isomorphism counts.",
+          "hypotheses": "Quantify over every prime p. In the final implication take any left rack of cardinality p that is medial and is not 2-reductive.",
+          "reviewer": "site-review-UUCLUtG49JtscmJlCM5e__HxsouNzkDBhpLsnylAI5Y",
+          "scope": "The target covers both equalities and the next sentence of Conjecture 6.5. The composite-order, asymptotic, admissibility and envelope problems elsewhere in §6 have separate coordinates.",
+          "source_statement": "The frozen README gives the two equations and the following idempotence assertion from Conjecture 6.5 in arXiv:1911.04991v1, §6, p. 15."
+        },
+        "dependencies": "The only import of the target is Mathlib. It uses finite operation tables, quotient by operation isomorphism, Nat.card and the left rack interface. The fixed external theorem is cited only in the separate solution.",
+        "domains": "The order is a natural prime. Fin p represents every carrier of that cardinality for enumeration, and the final implication ranges over every rack carrier with Nat.card R = p.",
+        "evidence": {
+          "audit_sha256": "cd66743d2b3b709012fd3bf89a91252b91e719bfc1bcbb42cddc5e9e719b1f99",
+          "owner_pull_request": 1,
+          "proposal_sha256": "85a6049ec86decf2f1a2ef096f7b420b8b24ab16d0d26db0bb16b2c681372b98"
+        },
+        "nonvacuity": "The primes 2 and 3 lie in the domain. At prime 3 the tables exhibit positive differences and a medial class that is not 2-reductive.",
+        "preparer": "site-publication-4f49d611573d7306c933196d3433da2ce6864fa7",
+        "reviewer": "site-review-UUCLUtG49JtscmJlCM5e__HxsouNzkDBhpLsnylAI5Y",
+        "source_sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579",
+        "target_digest": "8471a56494fd0e5d4a487a1dcc62af50cbe759de030628d2bea512a9de0aa0c3"
+      },
       "source": {
         "authors": [
           "Petr Vojtěchovský",
@@ -35,7 +59,7 @@
         "revision": "4f49d611573d7306c933196d3433da2ce6864fa7",
         "sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "8471a56494fd0e5d4a487a1dcc62af50cbe759de030628d2bea512a9de0aa0c3"
     }
   }
