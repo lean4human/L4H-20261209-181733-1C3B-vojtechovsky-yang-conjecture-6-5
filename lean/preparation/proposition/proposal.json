@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "r_{\\mathrm{med}}(p)-r_{\\mathrm{2\\text{-}red}}(p)=p-2",
+      "id": "rack-count",
+      "lean_fragment": "vy65MedialRackCount p - vy65TwoReductiveRackCount p = p - 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "q_{\\mathrm{med}}(p)-q_{\\mathrm{2\\text{-}red}}(p)=p-2",
+      "id": "quandle-count",
+      "lean_fragment": "vy65MedialQuandleCount p - vy65TwoReductiveQuandleCount p = p - 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "In particular, every medial rack of order $p$ that is not 2-reductive is a quandle.",
+      "id": "rack-idempotence",
+      "lean_fragment": "∀ (R : Type u) [Rack R], Nat.card R = p → Rack.IsAbelian R →\n      ¬ vy65RackTwoReductive R → ∀ x : R, x ◃ x = x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-4f49d611573d7306c933196d3433da2ce6864fa7",
+  "reading": {
+    "en": {
+      "contribution": "The target records the two distinct counts by actual operation isomorphism, together with the full idempotence implication for any rack of the same prime order.",
+      "credit": "Petr Vojtěchovský and Seung Yeop Yang proposed the conjecture in arXiv:1911.04991v1, §6, p. 15. The fixed TrureTuring declaration PrimeMedialRacks.result gives the formal proof.",
+      "motivation": "The two differences count medial isomorphism classes that fail 2-reductivity. The conjecture predicts an exact count at every prime order.",
+      "statement": "For every prime $p$, the numbers of isomorphism classes satisfy\n\n$$r_{\\mathrm{med}}(p)-r_{\\mathrm{2\\text{-}red}}(p)=p-2,\\qquad q_{\\mathrm{med}}(p)-q_{\\mathrm{2\\text{-}red}}(p)=p-2.$$\n\nIn particular, every medial rack of order $p$ that is not 2-reductive is a quandle.",
+      "title": "Vojtěchovský–Yang Conjecture 6.5 on prime-order medial racks and quandles"
+    },
+    "zh": {
+      "contribution": "目标按保持运算的双射取同构类，分别表述两条计数等式，并保留该素数阶中位 rack 在不满足 2-约化律时的幂等性结论。",
+      "credit": "Petr Vojtěchovský 与 Seung Yeop Yang 在 arXiv:1911.04991v1 第 6 节第 15 页提出猜想。固定版 TrureTuring 声明 PrimeMedialRacks.result 给出形式证明。",
+      "motivation": "两个差值分别计数不满足 2-约化律的中位 rack 与 quandle 同构类。猜想给出每个素数阶的精确计数。",
+      "statement": "对每个素数 $p$，相应的同构类计数满足\n\n$$r_{\\mathrm{med}}(p)-r_{\\mathrm{2\\text{-}red}}(p)=p-2,\\qquad q_{\\mathrm{med}}(p)-q_{\\mathrm{2\\text{-}red}}(p)=p-2.$$\n\n特别地，任意不满足 2-约化律的 $p$ 阶中位 rack 都是 quandle。",
+      "title": "Vojtěchovský–Yang 猜想 6.5：素数阶中位 rack 与 quandle 的计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261209-181733-1C3B-vojtechovsky-yang-conjecture-6-5",
+  "review_scope": {
+    "boundary_cases": "The least prime is 2 and both differences are zero there, as shown by Tables 1–2. Zero and one are outside the prime domain.",
+    "correspondence": {
+      "conclusion": "Both differences equal p minus 2, and every prime-order medial rack failing 2-reductivity is idempotent at all elements.",
+      "correspondence": "The first two conjuncts use the four law-filtered Nat.card counts on the Fin p operation-table quotient. The third conjunct directly encodes the implication on an arbitrary p-element rack.",
+      "definitions": "The frozen assumptions match the Introduction and §1.1 for racks, quandles, mediality and 2-reductivity. Tables 1–2 and §1.4 define all four isomorphism counts.",
+      "hypotheses": "Quantify over every prime p. In the final implication take any left rack of cardinality p that is medial and is not 2-reductive.",
+      "reviewer": "site-review-UUCLUtG49JtscmJlCM5e__HxsouNzkDBhpLsnylAI5Y",
+      "scope": "The target covers both equalities and the next sentence of Conjecture 6.5. The composite-order, asymptotic, admissibility and envelope problems elsewhere in §6 have separate coordinates.",
+      "source_statement": "The frozen README gives the two equations and the following idempotence assertion from Conjecture 6.5 in arXiv:1911.04991v1, §6, p. 15."
+    },
+    "dependencies": "The only import of the target is Mathlib. It uses finite operation tables, quotient by operation isomorphism, Nat.card and the left rack interface. The fixed external theorem is cited only in the separate solution.",
+    "domains": "The order is a natural prime. Fin p represents every carrier of that cardinality for enumeration, and the final implication ranges over every rack carrier with Nat.card R = p.",
+    "nonvacuity": "The primes 2 and 3 lie in the domain. At prime 3 the tables exhibit positive differences and a medial class that is not 2-reductive.",
+    "preparer": "site-publication-4f49d611573d7306c933196d3433da2ce6864fa7",
+    "reviewer": "site-review-UUCLUtG49JtscmJlCM5e__HxsouNzkDBhpLsnylAI5Y",
+    "source_sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579",
+    "target_digest": "8471a56494fd0e5d4a487a1dcc62af50cbe759de030628d2bea512a9de0aa0c3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Petr Vojtěchovský",
+      "Seung Yeop Yang"
+    ],
+    "locator": "arXiv:1911.04991v1, §6, printed p. 15, Conjecture 6.5 and the following idempotence consequence. Definitions are in the Introduction and §1.1 (pp. 1–2), and count notation is in Tables 1–2 and §1.4 (pp. 3–4).",
+    "path": "README.md",
+    "prior_credit": "Petr Vojtěchovský and Seung Yeop Yang state the conjecture and its idempotence consequence in the 2019 preprint. The cited fixed TrureTuring declaration proves both equalities and the consequence.",
+    "revision": "4f49d611573d7306c933196d3433da2ce6864fa7",
+    "sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579"
+  },
+  "source_digest": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579",
+  "sources": {
+    "README.md": {
+      "sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped _root_.Quandles\n\nuniverse u\n\n-- The inverse operations are uniquely determined by the bijective rows.\nprivate abbrev VY65RackTable (A : Type*) :=\n  { op : A → A → A // (∀ x, Function.Bijective (op x)) ∧\n      (∀ x y z, op x (op y z) = op (op x y) (op x z)) }\n\nprivate def vy65Iso {A B : Type*} (f : A ≃ B) (op : A → A → A) (op' : B → B → B) : Prop :=\n  ∀ x y, f (op x y) = op' (f x) (f y)\n\nprivate theorem vy65IsoSymm {A B : Type*} {f : A ≃ B} {op : A → A → A} {op' : B → B → B}\n    (h : vy65Iso f op op') : vy65Iso f.symm op' op := by\n  intro x y\n  apply f.injective\n  rw [f.apply_symm_apply, h, f.apply_symm_apply, f.apply_symm_apply]\n\nprivate theorem vy65IsoTrans {A B C : Type*} {f : A ≃ B} {g : B ≃ C}\n    {op : A → A → A} {op' : B → B → B} {op'' : C → C → C}\n    (h : vy65Iso f op op') (h' : vy65Iso g op' op'') : vy65Iso (f.trans g) op op'' := by\n  intro x y\n  change g (f (op x y)) = op'' (g (f x)) (g (f y))\n  rw [h, h']\n\nprivate def vy65TableSetoid (A : Type*) : Setoid (VY65RackTable A) where\n  r T U := ∃ f : A ≃ A, vy65Iso f T.val U.val\n  iseqv := ⟨fun _ => ⟨Equiv.refl _, fun _ _ => rfl⟩,\n    fun ⟨f, h⟩ => ⟨f.symm, vy65IsoSymm h⟩,\n    fun ⟨f, h⟩ ⟨g, k⟩ => ⟨f.trans g, vy65IsoTrans h k⟩⟩\n\n/-- Rack operation tables on `Fin n` modulo isomorphisms of the actual operations. -/\ndef VY65RackClass (n : ℕ) := Quotient (vy65TableSetoid (Fin n))\n\nprivate def vy65MedialLaw {A : Type*} (op : A → A → A) : Prop :=\n  ∀ x u v y, op (op x u) (op v y) = op (op x v) (op u y)\n\nprivate def vy65TwoReductiveLaw {A : Type*} (op : A → A → A) : Prop :=\n  ∀ x y u v, op (op x u) v = op (op y u) v\n\nprivate def vy65IdempotentLaw {A : Type*} (op : A → A → A) : Prop :=\n  ∀ x, op x x = x\n\nprivate theorem vy65MedialOfIso {A B : Type*} {f : A ≃ B}\n    {op : A → A → A} {op' : B → B → B} (h : vy65Iso f op op') (hm : vy65MedialLaw op) :\n    vy65MedialLaw op' := by\n  intro x u v y\n  obtain ⟨x, rfl⟩ := f.surjective x\n  obtain ⟨u, rfl⟩ := f.surjective u\n  obtain ⟨v, rfl⟩ := f.surjective v\n  obtain ⟨y, rfl⟩ := f.surjective y\n  have hf : ∀ x y, f (op x y) = op' (f x) (f y) := h\n  simpa only [hf] using congrArg f (hm x u v y)\n\nprivate theorem vy65TwoReductiveOfIso {A B : Type*} {f : A ≃ B}\n    {op : A → A → A} {op' : B → B → B} (h : vy65Iso f op op') (hr : vy65TwoReductiveLaw op) :\n    vy65TwoReductiveLaw op' := by\n  intro x y u v\n  obtain ⟨x, rfl⟩ := f.surjective x\n  obtain ⟨y, rfl⟩ := f.surjective y\n  obtain ⟨u, rfl⟩ := f.surjective u\n  obtain ⟨v, rfl⟩ := f.surjective v\n  have hf : ∀ x y, f (op x y) = op' (f x) (f y) := h\n  simpa only [hf] using congrArg f (hr x y u v)\n\nprivate theorem vy65IdempotentOfIso {A B : Type*} {f : A ≃ B}\n    {op : A → A → A} {op' : B → B → B} (h : vy65Iso f op op') (hi : vy65IdempotentLaw op) :\n    vy65IdempotentLaw op' := by\n  intro x\n  obtain ⟨x, rfl⟩ := f.surjective x\n  have hf : ∀ x y, f (op x y) = op' (f x) (f y) := h\n  simpa only [hf] using congrArg f (hi x)\n\nprivate def vy65MedialClass {n : ℕ} (c : VY65RackClass n) : Prop :=\n  Quotient.lift (s := vy65TableSetoid (Fin n)) (fun T : VY65RackTable (Fin n) => vy65MedialLaw T.val)\n    (fun _ _ he => by\n      obtain ⟨_, h⟩ := he\n      exact propext ⟨vy65MedialOfIso h, vy65MedialOfIso (vy65IsoSymm h)⟩) c\n\nprivate def vy65TwoReductiveClass {n : ℕ} (c : VY65RackClass n) : Prop :=\n  Quotient.lift (s := vy65TableSetoid (Fin n)) (fun T : VY65RackTable (Fin n) => vy65TwoReductiveLaw T.val)\n    (fun _ _ he => by\n      obtain ⟨_, h⟩ := he\n      exact propext ⟨vy65TwoReductiveOfIso h, vy65TwoReductiveOfIso (vy65IsoSymm h)⟩) c\n\nprivate def vy65QuandleClass {n : ℕ} (c : VY65RackClass n) : Prop :=\n  Quotient.lift (s := vy65TableSetoid (Fin n)) (fun T : VY65RackTable (Fin n) => vy65IdempotentLaw T.val)\n    (fun _ _ he => by\n      obtain ⟨_, h⟩ := he\n      exact propext ⟨vy65IdempotentOfIso h, vy65IdempotentOfIso (vy65IsoSymm h)⟩) c\n\n/-- Number of isomorphism classes of medial racks of order `n`. -/\nnoncomputable def vy65MedialRackCount (n : ℕ) : ℕ := Nat.card { c : VY65RackClass n // vy65MedialClass c }\n\n/-- Number of isomorphism classes of 2-reductive racks of order `n`. -/\nnoncomputable def vy65TwoReductiveRackCount (n : ℕ) : ℕ :=\n  Nat.card { c : VY65RackClass n // vy65TwoReductiveClass c }\n\n/-- Number of isomorphism classes of medial quandles of order `n`. -/\nnoncomputable def vy65MedialQuandleCount (n : ℕ) : ℕ :=\n  Nat.card { c : VY65RackClass n // vy65MedialClass c ∧ vy65QuandleClass c }\n\n/-- Number of isomorphism classes of 2-reductive quandles of order `n`. -/\nnoncomputable def vy65TwoReductiveQuandleCount (n : ℕ) : ℕ :=\n  Nat.card { c : VY65RackClass n // vy65TwoReductiveClass c ∧ vy65QuandleClass c }\n\n/-- The four-variable 2-reductive identity for a left rack. -/\ndef vy65RackTwoReductive (R : Type*) [Rack R] : Prop :=\n  ∀ x y u v : R, (x ◃ u) ◃ v = (y ◃ u) ◃ v\n\n/-- Vojtěchovský–Yang Conjecture 6.5, including its stated idempotence consequence. -/\ndef wishpool_target_prop : Prop :=\n  ∀ p : ℕ, p.Prime →\n    vy65MedialRackCount p - vy65TwoReductiveRackCount p = p - 2 ∧\n    vy65MedialQuandleCount p - vy65TwoReductiveQuandleCount p = p - 2 ∧\n    ∀ (R : Type u) [Rack R], Nat.card R = p → Rack.IsAbelian R →\n      ¬ vy65RackTwoReductive R → ∀ x : R, x ◃ x = x\n",
+    "state": "preparing",
+    "target_digest": "8471a56494fd0e5d4a487a1dcc62af50cbe759de030628d2bea512a9de0aa0c3"
+  },
+  "target_id": "proposition"
+}
