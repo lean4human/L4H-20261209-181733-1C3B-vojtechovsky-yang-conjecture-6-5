@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-181733-1C3B-vojtechovsky-yang-conjecture-6-5",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every prime $p$, the numbers of isomorphism classes satisfy\n\n$$r_{\\mathrm{med}}(p)-r_{\\mathrm{2\\text{-}red}}(p)=p-2,\\qquad q_{\\mathrm{med}}(p)-q_{\\mathrm{2\\text{-}red}}(p)=p-2.$$\n\nIn particular, every medial rack of order $p$ that is not 2-reductive is a quandle.",
+          "title": "Vojtěchovský–Yang Conjecture 6.5 on prime-order medial racks and quandles",
+          "value": "The differences count the medial isomorphism classes that fail 2-reductivity. The conjecture gives their exact number at each prime order and says that each such medial rack is idempotent."
+        },
+        "zh": {
+          "statement": "对每个素数 $p$，相应的同构类计数满足\n\n$$r_{\\mathrm{med}}(p)-r_{\\mathrm{2\\text{-}red}}(p)=p-2,\\qquad q_{\\mathrm{med}}(p)-q_{\\mathrm{2\\text{-}red}}(p)=p-2.$$\n\n特别地，任意不满足 2-约化律的 $p$ 阶中位 rack 都是 quandle。",
+          "title": "Vojtěchovský–Yang 猜想 6.5：素数阶中位 rack 与 quandle 的计数",
+          "value": "这两个差值分别计数不满足 2-约化律的中位同构类。猜想给出每个素数阶的精确计数，并断言其中每个中位 rack 都满足幂等律。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Petr Vojtěchovský",
+          "Seung Yeop Yang"
+        ],
+        "locator": "arXiv:1911.04991v1, §6, printed p. 15, Conjecture 6.5 and the following idempotence consequence. Definitions are in the Introduction and §1.1 (pp. 1–2), and count notation is in Tables 1–2 and §1.4 (pp. 3–4).",
+        "path": "README.md",
+        "prior_credit": "Petr Vojtěchovský and Seung Yeop Yang state the conjecture and its idempotence consequence in the 2019 preprint. The cited fixed TrureTuring declaration proves both equalities and the consequence.",
+        "revision": "4f49d611573d7306c933196d3433da2ce6864fa7",
+        "sha256": "d27cef9e4c2c501d1d486b97b26504bc46646b49798ee3a5dea868a1e8096579"
+      },
+      "state": "preparing",
+      "target_digest": "8471a56494fd0e5d4a487a1dcc62af50cbe759de030628d2bea512a9de0aa0c3"
+    }
+  }
 }
